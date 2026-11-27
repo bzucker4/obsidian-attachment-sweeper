@@ -1,0 +1,39 @@
+{
+	"name": "obsidian-attachment-sweeper",
+	"version": "1.0.0",
+	"description": "Obsidian plugin that finds unused and duplicate attachments, and trashes, archives or merges only what you pick.",
+	"main": "main.js",
+	"type": "module",
+	"scripts": {
+		"dev": "node esbuild.config.mjs",
+		"build": "tsc -noEmit -skipLibCheck && node esbuild.config.mjs production",
+		"test": "node --import tsx --import ./tests/setup/register.mjs --test tests/*.test.ts",
+		"version": "node version-bump.mjs && git add manifest.json versions.json",
+		"lint": "eslint ."
+	},
+	"keywords": [
+		"obsidian",
+		"plugin",
+		"attachments",
+		"unused",
+		"duplicates",
+		"images",
+		"cleanup"
+	],
+	"author": "Brian Zucker",
+	"license": "0BSD",
+	"devDependencies": {
+		"@eslint/js": "^9.39.5",
+		"@eslint/json": "^0.14.0",
+		"@types/node": "^22.20.7",
+		"esbuild": "^0.28.2",
+		"eslint": "^9.39.5",
+		"eslint-plugin-obsidianmd": "^0.6.0",
+		"globals": "^17.14.0",
+		"obsidian": "1.14.4",
+		"tslib": "^2.9.1",
+		"tsx": "^4.23.15",
+		"typescript": "~5.9.3",
+		"typescript-eslint": "^8.74.0"
+	}
+}

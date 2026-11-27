@@ -1,0 +1,8 @@
+.attachment-sweeper-modal .attachment-sweeper-list {
+	max-height: 60vh;
+	overflow-y: auto;
+}
+
+.attachment-sweeper-modal .attachment-sweeper-list .setting-item-name {
+	word-break: break-all;
+}

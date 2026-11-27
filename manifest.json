@@ -1,0 +1,11 @@
+{
+	"id": "attachment-sweeper",
+	"name": "Attachment Sweeper",
+	"version": "1.0.0",
+	"minAppVersion": "1.6.6",
+	"description": "Find attachments that no note or canvas uses, see how much space they take, and move the ones you pick to trash or an archive folder. Also merges duplicate files, with undo.",
+	"author": "Brian Zucker",
+	"authorUrl": "https://github.com/bzucker4",
+	"fundingUrl": "https://github.com/sponsors/bzucker4",
+	"isDesktopOnly": false
+}
